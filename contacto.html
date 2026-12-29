@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12345a">
+  <meta name="description" content="Formulario demostrativo de contacto. Este prototipo no envía mensajes.">
+  <title>Contacto | Consulado del Ecuador en Sevilla</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="prototype-notice" role="note"><span class="notice-mark" aria-hidden="true">!</span><span><strong>Prototipo no oficial.</strong> Publicación pendiente de autorización institucional.</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Consulado del Ecuador en Sevilla, inicio"><span class="brand-seal" aria-hidden="true"><span>EC</span></span><span class="brand-name">Consulado del Ecuador<span>en Sevilla</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="sr-only">Abrir menú</span><span aria-hidden="true">☰</span></button>
+    <nav id="site-navigation" class="site-navigation" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="camara-comercio.html">Cámara de Comercio</a><a href="emprendimiento.html">Apoyo al Emprendimiento</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
+  </header>
+  <main>
+    <section class="page-hero contact-hero"><div class="section-wrap page-hero-content"><p class="eyebrow">Estamos aquí para escucharte</p><h1>Contacto</h1><p>Un espacio para compartir tu consulta o interés.</p></div></section>
+    <section class="section-wrap contact-section">
+      <div class="contact-copy"><p class="eyebrow eyebrow-blue">Escríbenos</p><h2>Cuéntanos en qué podemos orientarte</h2><p>Completa los campos del formulario demostrativo. No se solicita información sensible.</p><div class="demo-alert" role="status"><span aria-hidden="true">i</span><p><strong>Formulario de demostración.</strong><br>Este sitio aún no tiene un servicio de recepción configurado y el formulario <strong>no envía mensajes</strong>.</p></div><p class="contact-note">No se publican dirección, teléfono ni correo institucional porque aún no se han proporcionado datos oficiales verificados.</p></div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row"><label for="name">Nombre</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="form-row"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-row"><label for="subject">Asunto</label><input id="subject" name="subject" type="text" required></div>
+        <div class="form-row"><label for="message">Mensaje</label><textarea id="message" name="message" rows="5" required></textarea></div>
+        <button class="button button-primary submit-button" type="submit">Probar formulario <span aria-hidden="true">→</span></button>
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="section-wrap footer-top"><a class="brand brand-footer" href="index.html"><span class="brand-seal" aria-hidden="true"><span>EC</span></span><span class="brand-name">Consulado del Ecuador<span>en Sevilla</span></span></a><p>Un espacio de encuentro entre Ecuador y Andalucía.</p><nav aria-label="Navegación del pie de página"><a href="camara-comercio.html">Cámara de Comercio</a><a href="emprendimiento.html">Emprendimiento</a><a href="contacto.html">Contacto</a></nav></div><div class="footer-bottom"><div class="section-wrap"><span>© <span data-current-year></span> Consulado del Ecuador en Sevilla</span><span>Prototipo no oficial · Publicación pendiente de autorización</span></div></div></footer>
+</body>
+</html>
